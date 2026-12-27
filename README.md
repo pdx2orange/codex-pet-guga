@@ -1,6 +1,8 @@
 # 管理员 · Codex 桌宠
 
-穿企鹅服的小管理员。她会在打招呼时眨一只眼，等你确认时合起翅膀，检查完工作后眯着眼笑。
+“咕咕嘎嘎”形象的codex宠物。
+
+小管理员会在打招呼时眨一只眼，等你确认时合起翅膀，检查完工作后眯着眼笑。
 
 [**下载桌宠 ZIP（2.1 MB）**](https://github.com/pdx2orange/codex-pet-guga/raw/refs/heads/main/dist/codex-pet-guga.zip) · [全部动作](previews/all-actions.gif) · [注视预览](previews/gaze.gif) · [English](#english)
 
@@ -41,7 +43,7 @@ pets/
 
 ## English
 
-**管理员 (Admin)** is a penguin-suited companion for Codex desktop clients with V3 custom pet support.
+**管理员 (Admin)** is a Codex pet based on the penguin-suited “Gugugaga” character for desktop clients with V3 custom pet support.
 
 1. [Download the pet ZIP](https://github.com/pdx2orange/codex-pet-guga/raw/refs/heads/main/dist/codex-pet-guga.zip) and extract it.
 2. Copy the entire `gugugaga-expressions` folder into `~/.codex/pets` on macOS or `%USERPROFILE%\.codex\pets` on Windows. If you set `CODEX_HOME`, use its `pets` subfolder. Create the folder if needed.
