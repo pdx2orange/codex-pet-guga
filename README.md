@@ -4,11 +4,13 @@
 
 小管理员会在打招呼时眨一只眼，等你确认时合起翅膀，检查完工作后眯着眼笑。
 
-[**下载桌宠 ZIP（2.1 MB）**](https://raw.githubusercontent.com/pdx2orange/codex-pet-guga/refs/tags/v1.0.1/dist/codex-pet-guga.zip) · [全部动作](previews/all-actions.gif) · [注视预览](previews/gaze.gif) · [English](#english)
+[**下载桌宠 ZIP（1.8 MB）**](https://raw.githubusercontent.com/pdx2orange/codex-pet-guga/refs/tags/v1.0.2/dist/codex-pet-guga.zip) · [全部动作](previews/all-actions.gif) · [注视预览](previews/gaze.gif) · [English](#english)
 
 ![管理员挥翅眨眼、跳跃大笑、委屈挤眼，以及等待、工作和检查时的表情](previews/expressions.gif)
 
 适用于支持 **V3 自定义桌宠** 的 Codex 桌面客户端。包含 7 组日常动作、8 个移动方向和 16 个注视方向。透明背景，无需运行安装脚本。
+
+**v1.0.2** 调整了挥翅、歪头和八向跑动的衔接。跳跃时白色肚皮保持饱满，落地后轻轻回到待机姿势。
 
 ## 安装
 
@@ -45,8 +47,22 @@ pets/
 
 **管理员 (Admin)** is a Codex pet based on the penguin-suited “Gugugaga” character for desktop clients with V3 custom pet support.
 
-1. [Download the pet ZIP](https://raw.githubusercontent.com/pdx2orange/codex-pet-guga/refs/tags/v1.0.1/dist/codex-pet-guga.zip) and extract it.
+1. [Download the pet ZIP](https://raw.githubusercontent.com/pdx2orange/codex-pet-guga/refs/tags/v1.0.2/dist/codex-pet-guga.zip) and extract it.
 2. Copy the entire `gugugaga-expressions` folder into `~/.codex/pets` on macOS or `%USERPROFILE%\.codex\pets` on Windows. If you set `CODEX_HOME`, use its `pets` subfolder. Create the folder if needed.
 3. Refresh **Settings → Pets** in Codex and select **管理员**. If the entry is missing, check the folder structure above and restart Codex.
 
 The ZIP contains only `pet.json` and `spritesheet.webp`. No installer or scripts are required.
+
+## 重建动画
+
+安装桌宠只需要上面的 ZIP。要修改动作，请克隆包含版本标签的仓库，准备 Python 3、NumPy、Pillow 和 Node.js，在仓库根目录运行以下命令。
+
+```sh
+python3 tools/rebuild.py
+```
+
+脚本从本地 Git 标签 `v1.0.1` 读取原版图集，重建动作并逐像素比对当前图集。若没有本地标签，可用 `--base` 指定原版的 `spritesheet.webp`。修改动作后，使用 `--output` 输出到新文件，保留现有版本。
+
+```sh
+python3 tools/rebuild.py --output updated.webp
+```
